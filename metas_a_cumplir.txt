@@ -1,0 +1,71 @@
+🔐 1. Sistema de usuarios
+Debe tener:
+Registro
+Login
+Contraseña
+Validaciones
+
+Extras:
+Ocultar contraseña (show="*")
+Evitar usuarios duplicados
+
+💰 2. Sistema bancario
+
+Funciones:
+Depositar
+Retirar
+Ver saldo
+
+Validaciones:
+
+No retirar más dinero del disponible
+No números negativos
+Campos vacíos
+
+
+🔄 3. Transferencias (MUY IMPORTANTE 🔥)
+
+
+Ejemplo:
+
+Usuario A envía dinero a Usuario B
+Debe:
+validar existencia
+actualizar ambos saldos
+guardar movimiento
+
+📜 4. Historial de movimientos
+
+Tabla con:
+
+tipo
+cantidad
+fecha
+descripción
+
+Haz:
+
+ingresos vs egresos
+movimientos por fecha
+🗄️ 6. Base de datos MySQl
+Tablas recomendadas:
+usuarios
+id
+nombre
+password
+saldo
+
+movimientos
+id
+usuario_id
+tipo
+cantidad
+fecha
+descripcion
+
+transferencias (opcional)
+emisor_id
+receptor_id
+cantidad
+fecha
+🎨 7. Usa CustomTkinter
